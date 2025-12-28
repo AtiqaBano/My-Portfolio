@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.navbar{
+    border-bottom : 2px solid rgb(237, 235, 235);
+    width: 100%;
+    position:sticky;
+    top: 0;
+    background-color: white;
+    padding: 10px ;
+}
+.navdiv{
+    display: flex;
+    justify-content:space-between;
+    margin-right: 50px;
+}
+.logo{
+    color:#ff03beff;
+    font-size: x-large;
+    padding: 0 5px;
+    margin-left: 50px;
+    font-weight: bolder;
+}
+span{
+    color:black;
+}
+.navbar a{
+    text-decoration: none;
+    color:black;
+    font-size: large;
+    padding: 20px;
+    font-weight:600;
+}
+a:hover{
+    color: #ff03beff;
+}
+.navdiv i{
+    font-size: 25px;
+    display: none;
+}
+#maindiv{
+    text-align: left;
+    padding: 20px;
+    border: 2px solid white;
+    display:flex;
+    justify-content: space-between;
+    margin-left: 50px;
+}
+.intro{
+    font-size:60px;
+    margin-top: 50px;
+}
+.intro span{
+    color:#ff03beff;
+}
+#maindiv h2{
+    font-size: 35px;
+}
+.content{
+    margin-top: 10px;
+    line-height: 25px;
+}
+.btn{
+    background-color:black;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size:large;
+    margin-top: 30px;
+    border: 1px solid black;
+    margin-right: 10px;
+    color: white;
+}
+.btn:hover {
+      border: 2px solid #ff03beff;
+      background-color: #ff03beff;
+      transform:scale(1.1);
+}
+.second{
+    background-color:white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: large;
+    margin-top: 30px;
+    border: 2px solid black;
+}
+.second:hover {
+      border: 1px solid #000000;
+      background-color:black;
+      color: white;
+      transform: scale(1.1);
+}
+#maindiv i {
+    font-size:x-large;
+    margin-top: 40px;
+    color: #ff03beff;
+    border-radius: 50%;
+    padding: 3px;
+    border: 3px solid #ff03beff;
+    margin-right: 20px;
+}
+#maindiv i:hover{
+    color:white;
+    border-radius: 0;
+    background-color:rgba(57, 57, 255, 0.995) ;
+    border: none;
+}
+#maindiv img{
+    margin-right: 40px;
+    border: 6px solid #ff03beff;
+    border-radius: 50%;
+    margin-top: 90px;
+}
+#about{
+    border: 2px solid white;
+}
+.me{
+    color:#ff03beff;
+    text-align: center;
+    margin-top: 50px;
+}
+#about img{
+    border: 6px solid #ff03beff;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#about h1{
+    text-align: center;
+    font-size: 30px;
+}
+#about p{
+    text-align: center;
+    margin-top: 20px;
+    line-height: 25px;
+}
+#education{
+    border: 2px solid white;
+}
+#education h1{
+    color: #ff03beff;
+    margin-top: 55px ;
+    font-size: 40px;
+    text-align: center;
+}
+.education{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    margin-top: 40px;
+}
+.journey{
+    border: 3px solid #ff03beff;
+    width: 350px;
+    border-radius: 5px;
+    padding:10px;
+    margin-left: 40px;
+    margin-bottom: 15px;
+}
+#skills{
+    text-align: center;
+    border: 2px solid white;
+    padding-bottom: 30px;
+}
+#skills h1{
+    color:#ff03beff;
+    text-align: center;
+    margin-top: 60px;
+    font-size: 40px;
+}
+.buttons{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.buton{
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    margin: 10px;
+    border: 2px solid #ff03beff;
+}
+.buton:hover{
+    background-color:#ff03beff;
+    border: 2px solid black;
+}
+#contact{
+ text-align: center;
+ border: 2px solid white;
+}
+#contact h1{
+    margin-bottom: 20px;
+    color:#ff03beff ;
+    font-size:40px ; 
+}
+.field{
+    border: 2px solid #ff03beff;
+    width: 200px;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    background-color:rgb(222, 209, 217);
+}
+.submit{
+    border-radius: 30px;
+    background-color:black;
+    color: white;
+    border: 2px solid #ff03beff;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+.submit:hover{
+    background-color: #ff03beff;
+    border: 2px solid black;
+}
+.end{
+    color:#ff03beff;
+    text-align: center;
+    font-size: 14px;
+    background-color: white;
+    border-top:1px solid rgb(147, 145, 145);
+    padding-top: 10px;
+}
+@media(max-width:850px){
+    .navbar a{
+        display: none;
+    }
+    .navbar i{
+        display: block;
+        margin-right: 0;
+    }
+    #maindiv{
+     margin-left: 0;
+     display: block;
+        
+    }
+    #maindiv img{
+        margin-top: 20px;
+    }
+    .intro{
+        font-size: 50px;
+    }
+    .content{
+        font-size:small;
+    }
+    .education{
+        margin-left: 0;
+        display: grid;
+        grid-template-columns: auto;
+    }
+}
+@media(max-width:430px){
+    .logo{
+        margin-left: 0;
+    }
+    .journey{
+        margin-left: 0;
+        font-size:15px ;
+    }
+}
